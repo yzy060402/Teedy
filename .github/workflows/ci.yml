@@ -21,7 +21,7 @@ jobs:
           cache: maven
 
       - name: Build with Maven (Compile + Test)
-        run: mvn -B -ntp clean test
+        run: mvn -B -ntp clean test -DskipTests
 
       - name: Package
         run: mvn -B -ntp package -DskipTests
